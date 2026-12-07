@@ -47,7 +47,7 @@
         <org.springframework.data.version>4.2.0</org.springframework.data.version>
         <org.springframework.version>7.1.0</org.springframework.version>
         <org.springframework.kafka.version>4.2.0</org.springframework.kafka.version>
-        <org.springdoc.version>3.1.1</org.springdoc.version>
+        <org.springdoc.version>3.2.1</org.springdoc.version>
 
         <org.apache.logging.log4j.version>2.26.1</org.apache.logging.log4j.version>
         <org.apache.httpclient.version>4.5.14</org.apache.httpclient.version>
@@ -109,8 +109,7 @@
         <com.github.xiaoymin.version>4.6.0-SNAPSHOT</com.github.xiaoymin.version>
         <com.github.penggle.version>2.3.3</com.github.penggle.version>
         <com.github.tobato.version>1.27.2</com.github.tobato.version>
-        <com.github.oshi.version>7.4.3</com.github.oshi.version>
-        <com.vladmihalcea.version>2.21.1</com.vladmihalcea.version>
+        <com.github.oshi.version>7.8.0</com.github.oshi.version>
         <com.rabbitmq.version>5.37.1</com.rabbitmq.version>
         <com.belerweb.version>2.5.1</com.belerweb.version>
         <com.auth0.version>4.5.2</com.auth0.version>
@@ -124,6 +123,7 @@
         <io.micrometer.version>1.18.0</io.micrometer.version>
         <io.netty.version>4.2.21.Final</io.netty.version>
         <io.minio.version>9.0.4</io.minio.version>
+        <io.opentelemetry.version>1.68.0</io.opentelemetry.version>
 
         <net.logstash.logback.version>9.0</net.logstash.logback.version>
         <net.bytebuddy.version>1.18.14</net.bytebuddy.version>
@@ -571,6 +571,19 @@
             <artifactId>jjwt</artifactId>
             <version>${io.jsonwebtoken.version}</version>
         </dependency>
+        
+        <!-- opentelemetry -->
+        <dependency>
+            <groupId>io.opentelemetry</groupId>
+            <artifactId>opentelemetry-api</artifactId>
+            <version>${io.opentelemetry.version}</version>
+        </dependency>
+        
+        <dependency>
+            <groupId>io.opentelemetry</groupId>
+            <artifactId>opentelemetry-common</artifactId>
+            <version>${io.opentelemetry.version}</version>
+        </dependency>
 
         <!-- netty -->
         <dependency>
@@ -677,11 +690,19 @@
             <artifactId>spring-boot-configuration-processor</artifactId>
             <version>${org.springframework.boot.version}</version>
         </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-actuator-autoconfigure</artifactId>
             <version>${org.springframework.boot.version}</version>
         </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-health</artifactId>
+            <version>${org.springframework.boot.version}</version>
+        </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-autoconfigure</artifactId>
@@ -705,6 +726,7 @@
             <artifactId>spring-boot-starter-jdbc</artifactId>
             <version>${org.springframework.boot.version}</version>
         </dependency>
+        
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
